@@ -32,3 +32,4 @@
 
 _The classes: (6) ChessPocket, (7) DarkModeSwitch, (9) Engine Modal, (25) Promotional Modal, (27) RoundedSwitch and (28) SettingsTab are not displayed in the graphic below. They are visualized in their own graphics._
 
+![Component-Overview](https://github.com/LucyLMM/images/LiGroundComponents.png)
